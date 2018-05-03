@@ -3,3 +3,4 @@ Welcome to the hadoop wiki!
 
 * https://hadoopecosystemtable.github.io/
 * http://www.bogotobogo.com/DesignPatterns/Dependency_Injection_Design_Pattern_Inversion_Of_Control_IoC.php
+* https://techvidvan.com/tutorials/hadoop-ecosystem-tutorial/
